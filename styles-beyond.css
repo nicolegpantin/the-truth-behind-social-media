@@ -1,0 +1,175 @@
+html {
+  scroll-behavior: smooth;
+}
+
+#body {
+  --bs-bg-body: #010A12;
+  --bs-fg-body: #F1F7FB;
+  background-color: #010A12;
+  background-image: url("images/bg-body.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #F1F7FB;
+}
+
+#navigation {
+  --bs-navbar-bg: #010A12;
+  --bs-navbar-color: #F1F7FB;
+  --bs-navbar-brand-color: #F1F7FB;
+  --bs-navbar-brand-hover-color: #1AACEA;
+  --bs-navbar-hover-color: #1AACEA;
+  --bs-navbar-active-color: #1AACEA;
+  background-color: #010A12;
+  color: #F1F7FB;
+  border-bottom: 1px solid rgba(241, 247, 251, 0.12);
+}
+
+#navigation .navbar-toggler {
+  color: #F1F7FB;
+}
+
+/* Mobile drawer menu text (#010A12 on light drawer background) */
+#mainNav .nav-link,
+#mainNav .drawer-title {
+  --bs-nav-link-color: #010A12;
+  color: #010A12;
+}
+
+#mainNav .nav-link:hover,
+#mainNav .nav-link.active {
+  color: #1AACEA;
+}
+
+@media (min-width: 768px) {
+  #mainNav .nav-link {
+    --bs-navbar-color: #F1F7FB;
+    --bs-nav-link-color: #F1F7FB;
+    color: #F1F7FB;
+  }
+
+  #mainNav .nav-link:hover,
+  #mainNav .nav-link.active {
+    --bs-navbar-hover-color: #1AACEA;
+    color: #1AACEA;
+  }
+}
+
+#hero-beyond {
+  background-image: url("images/bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #F1F7FB;
+}
+
+#hero-beyond h1,
+#hero-beyond p {
+  --bs-fg: #F1F7FB;
+  color: #F1F7FB;
+}
+
+.card {
+  --bs-card-bg: #010A12;
+  --bs-card-color: #F1F7FB;
+  --bs-card-border-color: #F1F7FB;
+  background-color: #010A12;
+  color: #F1F7FB;
+  border: 1px solid #F1F7FB;
+  border-radius: 0.75rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: scale(1.015);
+  box-shadow: 0 10px 25px rgba(26, 172, 234, 0.25);
+  z-index: 2;
+}
+
+.card h2,
+.card h3,
+.card h4,
+.card h6 {
+  color: #1AACEA;
+  font-weight: 700;
+}
+
+/* Card body text, bold phrases, and lists */
+.card p,
+.card li,
+.card b,
+.card strong {
+  --bs-fg: #F1F7FB;
+  color: #F1F7FB;
+}
+
+.card ul li::marker {
+  color: #1AACEA;
+}
+
+#beyond-topic iframe,
+#next-content iframe {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(241, 247, 251, 0.25);
+  background-color: #010A12;
+  display: block;
+}
+
+.topic-about .card-body {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 1rem;
+}
+
+.topic-about .btn-solid {
+  align-self: center;
+}
+
+.btn-solid {
+  --bs-btn-bg: #1AACEA;
+  --bs-btn-color: #010A12;
+  --bs-btn-hover-bg: #1593c9;
+  --bs-btn-hover-color: #010A12;
+  --bs-btn-border-color: #1AACEA;
+  background-color: #1AACEA;
+  color: #010A12;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-solid:hover {
+  --bs-btn-hover-bg: transparent;
+  --bs-btn-hover-color: #ffffff;
+  background: linear-gradient(
+    90deg,
+    #ff0000,
+    #ff7300,
+    #fffb00,
+    #48ff00,
+    #00ffd5,
+    #002bff,
+    #7a00ff,
+    #ff00c8,
+    #ff0000
+  );
+  background-size: 400% 400%;
+  color: #ffffff;
+  border-color: transparent;
+  box-shadow: 0 0 15px rgba(26, 172, 234, 0.7);
+  animation: rgb-glow 3s linear infinite;
+}
+
+@keyframes rgb-glow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}

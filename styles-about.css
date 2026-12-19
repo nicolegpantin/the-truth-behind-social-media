@@ -1,0 +1,108 @@
+/* ================= PAGE BASE ================= */
+#body {
+  --bs-bg-body: #010A12;
+  --bs-fg-body: #F1F7FB;
+  background-image: url(images/bg-body.png);
+  color: #F1F7FB;
+}
+
+/* ================= NAVBAR & MOBILE DRAWER ================= */
+#navigation {
+  --bs-navbar-bg: #010A12;
+  --bs-navbar-color: #F1F7FB;
+  --bs-navbar-brand-color: #F1F7FB;
+  --bs-navbar-brand-hover-color: #1AACEA;
+  --bs-navbar-hover-color: #1AACEA;
+  --bs-navbar-active-color: #1AACEA;
+  background-color: #010A12;
+  color: #F1F7FB;
+}
+
+#navigation .navbar-toggler {
+  color: #F1F7FB;
+}
+
+
+
+/* Mobile drawer menu text (#010A12 on light drawer background) */
+#mainNav .nav-link,
+#mainNav .drawer-title {
+  --bs-navbar-color: #F1F7FB;
+  --bs-nav-link-color: #010A12;
+  color: #F1F7FB;
+}
+
+#mainNav .nav-link:hover {
+  --bs-navbar-hover-color: #1AACEA;
+  color: #1AACEA;
+}
+
+/* Desktop navbar menu text (#F1F7FB on dark #010A12 navbar) */
+@media (min-width: 768px) {
+  #mainNav .nav-link {
+    --bs-navbar-color: #F1F7FB;
+    --bs-nav-link-color: #F1F7FB;
+    color: #F1F7FB;
+  }
+
+  #mainNav .nav-link:hover {
+    --bs-navbar-hover-color: #1AACEA;
+    color: #1AACEA;
+  }
+}
+
+/* ================= HERO SECTION ================= */
+#hero-about{
+ background-image: url(images/bg.png);
+  background-size:cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #F1F7FB;
+}
+
+#hero-about h1{
+  --bs-fg: #F1F7FB;
+  color: #F1F7FB;
+}
+
+/* ================= CARDS & CONTENT BOXES ================= */
+.card {
+  --bs-card-bg: #010A12;
+  --bs-card-color: #F1F7FB;
+  --bs-card-border-color: #F1F7FB;
+  background-color: #010A12;
+  color: #F1F7FB;
+  
+}
+
+/* Card headings (#1AACEA) */
+.card h5 {
+  color: #1AACEA;
+  font-weight: 700;
+}
+
+/* Card body text and list items (#010A12) */
+.card p,
+.card li {
+  --bs-fg: #F1F7FB;
+  color: #F1F7FB;
+}
+
+/* Bold phrases inside cards */
+.card b,
+.card strong {
+  --bs-fg: #F1F7FB;
+  color: #F1F7FB;
+}
+
+
+/* Smooth hover enlargement for all cards */
+.card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 25px rgba(26, 172, 234, 0.25);
+  z-index: 2;
+}
